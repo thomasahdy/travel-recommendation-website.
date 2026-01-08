@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TravelBloom</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <i class="fa-solid fa-plane"></i> TravelBloom
+  </div>
+
+  <div class="nav-links">
+    <a href="travel_recommendation.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+
+  <div class="search-box">
+    <input id="searchInput" type="text" placeholder="Enter a destination or keyword">
+    <button onclick="search()">Search</button>
+    <button onclick="clearResults()">Clear</button>
+  </div>
+</nav>
+
+<!-- Social Sidebar -->
+<div class="social-bar">
+  <i class="fab fa-twitter"></i>
+  <i class="fab fa-facebook-f"></i>
+  <i class="fab fa-instagram"></i>
+  <i class="fab fa-youtube"></i>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>EXPLORE<br>DREAM<br>DESTINATION</h1>
+    <p>
+      It encourages exploration of unfamiliar territories,
+      embracing diverse cultures and landscapes.
+    </p>
+    <button class="cta">BOOK NOW</button>
+  </div>
+
+  <div class="hero-right">
+    <div id="results" class="results-panel"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
